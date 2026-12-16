@@ -1,0 +1,5 @@
+Metadata-Version: 2.4
+Name: numerical-tools
+Version: 0.1.0
+Summary: Numerical tools for my research projects
+Requires-Dist: numpy
